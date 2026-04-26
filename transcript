@@ -1,0 +1,17 @@
+# Reading C:/altera/91/modelsim_ase/tcl/vsim/pref.tcl 
+# Loading project lab5_Melnychenko
+# Compile of lab5_Melnychenko.v was successful.
+vsim work.demux_1to8_z_state
+# vsim work.demux_1to8_z_state 
+# Loading work.demux_1to8_z_state
+do C:/altera/91/modelsim_ase/examples/laba5/stim.do
+run -all
+add wave sim:/demux_1to8_z_state/*
+do C:/altera/91/modelsim_ase/examples/laba5/stim.do
+run -all
+quit -sim
+vsim work.demux_1to8_z_state
+# vsim work.demux_1to8_z_state 
+# Loading work.demux_1to8_z_state
+add wave sim:/demux_1to8_z_state/*
+do C:/altera/91/modelsim_ase/examples/laba5/stim.do
